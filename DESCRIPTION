@@ -1,0 +1,13 @@
+Package: sigaltMesh3d
+Type: Package
+Title: Morphometrics from 3D meshes - size, surface area, volume and measurement error
+Version: 0.1.0
+Authors@R: person("Eduardo Juventino", "Ramírez Chávez", role = c("aut", "cre"),
+                  email = "sigaltsig@gmail.com")
+Description: Batch metrics for OBJ/PLY/STL meshes of shells, corals, bones or artefacts: repair of fragments split at texture seams, oriented and axis-aligned bounding boxes, surface area, open boundaries and volume (exact for closed meshes, flagged when an opening is capped), and technical error of measurement from repeated scans.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: geometry, utils, stats, graphics, grDevices, tools
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3

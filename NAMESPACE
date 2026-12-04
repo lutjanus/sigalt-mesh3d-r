@@ -1,0 +1,13 @@
+# Generated: one export per documented function
+export(read_mesh)
+export(write_obj)
+export(merge_vertices)
+export(face_areas)
+export(drop_fragments)
+export(boundary_loops)
+export(is_watertight)
+export(mesh_volume)
+export(obb_extents)
+export(mesh_metrics)
+export(repeatability)
+export(mesh_batch)
